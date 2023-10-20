@@ -1,11 +1,11 @@
 ## tree-sitterの準備
 tree-sitterはRust製パーサジェネレータだが、主要な言語については文法ファイルを定義した上で公式がパーサを用意している。例えばJavaならtree-sitter-javaリポジトリのgrammer.jsに文法が定義されている。
 
-https://tree-sitter.github.io/tree-sitter/
-https://docs.rs/tree-sitter/latest/tree_sitter/
-https://crates.io/crates/tree-sitter
-https://github.com/tree-sitter/tree-sitter
-https://github.com/tree-sitter/tree-sitter-java/
+- https://tree-sitter.github.io/tree-sitter/
+- https://docs.rs/tree-sitter/latest/tree_sitter/
+- https://crates.io/crates/tree-sitter
+- https://github.com/tree-sitter/tree-sitter
+- https://github.com/tree-sitter/tree-sitter-java/
 
 Rustから利用する場合は以下のようにする。まずプロジェクトディレクトリ直下に`tree-sitter/`と`tree-sitter-java/`を置く。`tree-sitter/`で`make`を実行し実行ファイルを生成する。次に`Cargo.toml`で
 
