@@ -39,9 +39,9 @@ PMDではclassだけでなくenumも数える。閾値には規定でATFD > 5 &&
 
 ## 参考
 文献
-[Object-Oriented Metrics in Practice: Using Software Metrics to Characterize, Evaluate, and Improve the Design of Object-Oriented Systems](https://link.springer.com/book/10.1007/3-540-39538-5): 5章にGod Classの定義がある。
-[JavaMetrics (PMD Java 7.0.0-rc4 API)](https://docs.pmd-code.org/apidocs/pmd-java/7.0.0-rc4/net/sourceforge/pmd/lang/java/metrics/JavaMetrics.html#CYCLO): PMDの循環的複雑度。
-[A Complexity Measure](http://www.literateprogramming.com/mccabe.pdf): 循環的複雑度が提案された論文。
+- [Object-Oriented Metrics in Practice: Using Software Metrics to Characterize, Evaluate, and Improve the Design of Object-Oriented Systems](https://link.springer.com/book/10.1007/3-540-39538-5): 5章にGod Classの定義がある。
+- [JavaMetrics (PMD Java 7.0.0-rc4 API)](https://docs.pmd-code.org/apidocs/pmd-java/7.0.0-rc4/net/sourceforge/pmd/lang/java/metrics/JavaMetrics.html#CYCLO): PMDの循環的複雑度。
+- [A Complexity Measure](http://www.literateprogramming.com/mccabe.pdf): 循環的複雑度が提案された論文。
 
 実装
 - https://pmd.github.io/: Javaによる静的解析ツール。様々な言語で使える。
