@@ -10,7 +10,7 @@
 
 オプションとして論理演算子を無視するignoreBooleanPathsとassertを考慮するconsiderAssertがある。
 
-## WMC(Weighted Method Count, Weighted Method per Class)
+## WMC(Weighted Method Count)
 クラスに含まれるメソッドの重みの和。PMDでは循環的複雑度のコンストラクタを含めた和を用いる。
 
 ## ATFD(Access to Foreign Data)
@@ -21,7 +21,7 @@ PMDでのアクセサの定義は
 - getter: メソッド名がget, isで始まり、引数を取らないもの。
 - setter: メソッド名がsetで始まり、引数を一つ以上取るもの。
 
-となっている。
+となっている。また、非staticなフィールドに限っている。
 
 ## TCC(Tight Class Cohesion)
 クラス内のメソッド対の内、自クラス内の共通のフィールドにアクセスしているものの割合。データの参照がクラス内でどれだけ完結しているかを表す。
@@ -40,8 +40,8 @@ PMDではclassだけでなくenumも数える。閾値には規定でATFD > 5 &&
 ## 参考
 文献
 - [Object-Oriented Metrics in Practice: Using Software Metrics to Characterize, Evaluate, and Improve the Design of Object-Oriented Systems](https://link.springer.com/book/10.1007/3-540-39538-5): 5章にGod Classの定義がある。
-- [JavaMetrics (PMD Java 7.0.0-rc4 API)](https://docs.pmd-code.org/apidocs/pmd-java/7.0.0-rc4/net/sourceforge/pmd/lang/java/metrics/JavaMetrics.html#CYCLO): PMDの循環的複雑度。
 - [A Complexity Measure](http://www.literateprogramming.com/mccabe.pdf): 循環的複雑度が提案された論文。
+- [JavaMetrics (PMD Java 7.0.0-rc4 API)](https://docs.pmd-code.org/apidocs/pmd-java/7.0.0-rc4/net/sourceforge/pmd/lang/java/metrics/JavaMetrics.html#CYCLO): PMDの循環的複雑度。
 
 実装
 - https://pmd.github.io/: Javaによる静的解析ツール。様々な言語で使える。
